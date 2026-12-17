@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  --background-image: url("/images/background-light.jpg");
+  --color-page: #f8fafc;
+  --color-text: #172033;
+  --color-muted: #526174;
+  --color-surface: rgb(255 255 255 / 88%);
+  --color-surface-hover: #e8f2f2;
+  --color-border: rgb(15 23 42 / 14%);
+  --color-primary: #0f766e;
+  --color-primary-hover: #115e59;
+  --color-primary-text: #ffffff;
+  --color-secondary: #e6f2f0;
+  --color-secondary-text: #115e59;
+  --color-focus: #0d9488;
+}

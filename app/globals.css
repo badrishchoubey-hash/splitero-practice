@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "./themes/light.css";
+@import "./themes/dark.css";
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--font-montserrat), sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-page);
+  position: relative;
+  isolation: isolate;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--background-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.theme-text {
+  color: var(--color-text);
+}
+.theme-muted {
+  color: var(--color-muted);
+}
+.theme-primary-text {
+  color: var(--color-primary);
+}
+.theme-surface {
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+  backdrop-filter: blur(12px);
+}
+.theme-surface-hover:hover {
+  background-color: var(--color-surface-hover);
+}
+.theme-primary {
+  color: var(--color-primary-text);
+  background-color: var(--color-primary);
+}
+.theme-primary:hover {
+  background-color: var(--color-primary-hover);
+}
+.theme-secondary {
+  color: var(--color-secondary-text);
+  background-color: var(--color-secondary);
+}
+.theme-secondary:hover {
+  background-color: var(--color-surface-hover);
+}
+:where(a, button):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}

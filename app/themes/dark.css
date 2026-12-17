@@ -1,0 +1,16 @@
+.dark {
+  color-scheme: dark;
+  --background-image: url("/images/background-dark.jpg");
+  --color-page: #0b1220;
+  --color-text: #e8eef7;
+  --color-muted: #b2bfd1;
+  --color-surface: rgb(15 23 42 / 88%);
+  --color-surface-hover: rgb(51 65 85 / 92%);
+  --color-border: rgb(203 213 225 / 20%);
+  --color-primary: #2dd4bf;
+  --color-primary-hover: #5eead4;
+  --color-primary-text: #082f2d;
+  --color-secondary: rgb(30 41 59 / 92%);
+  --color-secondary-text: #d5fbf5;
+  --color-focus: #5eead4;
+}
