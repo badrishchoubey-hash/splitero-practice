@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { Montserrat } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/layout/Header";
 
 const montserrat = Montserrat({
   subsets: ["latin"],

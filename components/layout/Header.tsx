@@ -73,9 +73,54 @@ const navigation: NavigationItem[] = [
       },
     ],
   },
-  { name: "Sell your home", href: "/history" },
-  { name: "Connect", href: "/services" },
-  { name: "Blog", href: "/blog" },
+  {
+    name: "Sell your home",
+    children: [
+      {
+        name: "Splitero Homes",
+        href: "/how-it-works",
+        description:
+          "Our brokerage can help maximize your home’s value when you’re ready to sell.",
+      },
+    ],
+  },
+  {
+    name: "Connect",
+    children: [
+      {
+        name: "About us",
+        href: "/how-it-works",
+        description:
+          "We’re on a mission to help homeowners better access their home equity.",
+      },
+      {
+        name: "Contact us",
+        href: "/eligibility",
+        description: "Reach out with any questions. We’re happy to help.",
+      },
+    ],
+  },
+  {
+    name: "Blog",
+    children: [
+      {
+        name: "Featured",
+        href: "/how-it-works",
+        description:
+          "What Is a Home Equity Investment? Understanding the Basics",
+      },
+      {
+        name: "Featured Wealth",
+        href: "/eligibility",
+        description: "How to Use Home Equity to Build Wealth",
+      },
+      {
+        name: "Read all articles",
+        href: "/eligibility",
+        description: "Discover personal finance and homeowner tips, real estate insights, and more.",
+      },
+    ],
+  },
 ];
 
 export default function Header() {
@@ -113,6 +158,7 @@ export default function Header() {
             width={120}
             height={40}
             className="h-10 w-auto mt-3"
+            loading="eager"
           />
         </Link>
 
